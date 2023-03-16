@@ -1,0 +1,5 @@
+Welcome to the JSPoop wiki!
+
+Don't worry about the name, it's just a small project of an esoteric programming language.
+
+
